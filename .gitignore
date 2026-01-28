@@ -16,3 +16,5 @@ wheels/
 !.gitignore
 !federated_learning/
 !federated_learning/**
+!CMAPPSData/
+!CMAPPSData/**
