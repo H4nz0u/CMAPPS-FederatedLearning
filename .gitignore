@@ -1,0 +1,18 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv/
+
+# Ignore everything
+*
+
+# But keep this file and the folder we want
+!.gitignore
+!federated_learning/
+!federated_learning/**
